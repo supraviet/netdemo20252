@@ -1,0 +1,36 @@
+﻿@model PROGRAMACION_1.Models.Jugador
+
+<h2>Registro de Jugadores LOL</h2>
+
+<form asp-action="Registrar" method="post">
+    <div>
+        <label asp-for="Nombre"></label>
+        <input asp-for="Nombre" class="form-control" />
+        <span asp-validation-for="Nombre" class="text-danger"></span>
+    </div>
+    
+    <div>
+        <label asp-for="Edad"></label>
+        <input asp-for="Edad" class="form-control" />
+        <span asp-validation-for="Edad" class="text-danger"></span>
+    </div>
+    
+    <div>
+        <label asp-for="Frecuencia_Juego"></label>
+        <select asp-for="Frecuencia_Juego" class="form-control">
+            <option value="">Seleccione...</option>
+            <option value="Diario">Diario</option>
+            <option value="Semanal">Semanal</option>
+            <option value="Mensual">Mensual</option>
+        </select>
+        <span asp-validation-for="Frecuencia_Juego" class="text-danger"></span>
+    </div>
+    
+    <div>
+        <label asp-for="Años_Juego"></label>
+        <input asp-for="Años_Juego" class="form-control" />
+        <span asp-validation-for="Años_Juego" class="text-danger"></span>
+    </div>
+    
+    <button type="submit" class="btn btn-primary">Registrar</button>
+</form>
